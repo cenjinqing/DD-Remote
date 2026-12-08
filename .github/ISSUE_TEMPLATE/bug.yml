@@ -1,5 +1,5 @@
-<!-- SPDX-FileCopyrightText: 2026 ybblab -->
-<!-- SPDX-License-Identifier: Apache-2.0 -->
+# SPDX-FileCopyrightText: 2026 ybblab
+# SPDX-License-Identifier: Apache-2.0
 
 name: Bug report / 问题反馈
 description: Something does not work as expected. / 出现异常或不符合预期的行为。
