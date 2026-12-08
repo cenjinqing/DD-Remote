@@ -1,0 +1,31 @@
+<!-- SPDX-FileCopyrightText: 2026 ybblab -->
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+
+name: Feature request / 功能建议
+description: Suggest an improvement. / 提出改进建议。
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does it solve / 要解决的问题
+      description: Describe the situation where the current behaviour falls short. / 说明现在的做法在什么情况下不够用。
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change / 建议的做法
+      description: How the app or the controller should behave instead. / 希望应用或控制端改成什么样。
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered / 考虑过的其他做法
+      description: Other ways you tried or thought about. / 你试过或考虑过的其他方式。
+    validations:
+      required: false

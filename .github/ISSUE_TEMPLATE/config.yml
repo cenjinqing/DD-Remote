@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 私密漏洞报告 / Report a vulnerability
+    url: https://github.com/ybblab/DD-Remote/security/advisories/new
+    about: 安全问题请私下报告，不要公开 Issue。/ Report security problems privately, never in a public issue.
+  - name: 贡献指南 / Contributing
+    url: https://github.com/ybblab/DD-Remote/blob/main/CONTRIBUTING.md
+    about: 提交 PR 前请先阅读。/ Read this before opening a pull request.

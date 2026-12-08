@@ -16,7 +16,7 @@ and versions follow [Semantic Versioning](https://semver.org/).
 - The Windows and macOS controllers can open the official releases page for a manual update if publisher verification fails. Both packages retain the ybblab self-signed certificate, which may trigger system warnings. The macOS package has not been notarized by Apple.
 - Update the host and controller together. The Android host APK supports `arm64-v8a` and `x86_64`. Devices that can only run 32-bit apps should stay on `0.2.0`. The iPhone and iPad package requires self-signing.
 
-## [0.2.0]
+## [0.2.0] - 2026-12-07
 
 - Added Tailcat for remote access across networks without signing in. Scan a QR code or paste a one-time invitation, then have the Android device owner verify and approve the pairing.
 - Simplified Add device and first-time setup on the Android host. The Mac controller can scan with the system camera or read QR codes from screenshots and photos.

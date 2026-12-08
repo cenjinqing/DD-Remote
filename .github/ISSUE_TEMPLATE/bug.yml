@@ -1,0 +1,88 @@
+<!-- SPDX-FileCopyrightText: 2026 ybblab -->
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+
+name: Bug report / 问题反馈
+description: Something does not work as expected. / 出现异常或不符合预期的行为。
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. The fields below match what the project needs to reproduce a problem.
+        感谢反馈，以下信息用于复现问题，请逐项填写。
+        Security problems belong in the private report link, not in a public issue.
+        安全问题请通过仓库的私密漏洞报告提交，不要公开 Issue。
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened / 发生了什么
+      description: What you did, what you expected, and what you saw instead. / 你做了什么、期望的结果和实际看到的情况。
+    validations:
+      required: true
+
+  - type: input
+    id: phone
+    attributes:
+      label: Phone and Android version / 手机机型与 Android 版本
+      placeholder: 小米 MIX Fold 4，Android 15
+    validations:
+      required: true
+
+  - type: dropdown
+    id: engine
+    attributes:
+      label: How the engine was started / 引擎启动方式
+      options:
+        - 无线调试 / Wireless debugging
+        - 网络调试 / Network debugging
+        - Shizuku
+        - Root
+        - 不确定 / Not sure
+    validations:
+      required: true
+
+  - type: dropdown
+    id: controller
+    attributes:
+      label: Controller / 控制端
+      options:
+        - macOS
+        - Windows
+        - Linux
+        - Android
+        - iOS
+    validations:
+      required: true
+
+  - type: dropdown
+    id: network
+    attributes:
+      label: Network / 网络
+      options:
+        - 同一 Wi-Fi / Same Wi-Fi
+        - Tailcat
+        - Tailscale
+        - 移动数据 / Mobile data
+        - 不确定 / Not sure
+    validations:
+      required: true
+
+  - type: input
+    id: versions
+    attributes:
+      label: Versions / 版本
+      description: From Settings › About on both sides. / 在两端「设置 › 关于」里看到的版本。
+      placeholder: Host 0.2.1，Controller 0.2.1
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots / 日志或截图
+      description: Remove pairing codes, tokens, device serials and personal content first. / 请先去掉配对码、令牌、设备序列号和个人的内容。
+      render: text
+    validations:
+      required: false

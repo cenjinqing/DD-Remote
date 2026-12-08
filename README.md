@@ -53,7 +53,7 @@
 
 ## 开始
 
-1. 从 [Releases](https://github.com/ybblab/DD-Remote/releases) 下载。被控设备装 `Host`（Android 13+），操作设备装 `Controller`。新版 Android APK 需要 64 位 Android 系统。
+1. 从 [Releases](https://github.com/ybblab/DD-Remote/releases) 下载。被控设备装 `Host`（Android 13+），操作设备装 `Controller`。新版 Android APK 需要 64 位 Android 系统，仅支持 32 位应用的设备请继续使用 `0.2.0`。下载后可用同一发布页的 `SHA256SUMS` 核对安装包。
 2. 按[官网指南](https://dd-remote.ybblab.com/download/)完成授权与配对（iOS 需[自签安装](docs/zh-CN/ios-install.md)）
 
 ## 构建
